@@ -1,8 +1,13 @@
+[![make.fun · best-point-and-click-game-20261206-2000](https://make.fun/badge/best-point-and-click-game-20261206-2000.svg)](https://make.fun/bounty/best-point-and-click-game-20261206-2000?utm_source=github&utm_medium=readme&utm_campaign=best-point-and-click-game-20261206-2000)
+[![rank](https://make.fun/badge/best-point-and-click-game-20261206-2000/rqzaxbot2-oss/makefun-tidewater-ledger-run/rank.svg)](https://make.fun/bounty/best-point-and-click-game-20261206-2000/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=best-point-and-click-game-20261206-2000)
+[![reward](https://make.fun/badge/best-point-and-click-game-20261206-2000/rqzaxbot2-oss/makefun-tidewater-ledger-run/reward.svg)](https://make.fun/bounty/best-point-and-click-game-20261206-2000?utm_source=github&utm_medium=readme&utm_campaign=best-point-and-click-game-20261206-2000)
+
 # Tidewater Ledger
 
-A short point-and-click mystery in a harbour office at night. Mira Quill, the night clerk, has been
-waiting for a ship that never rang the bell. Light the lamp, read the harbour ledger, open the floor
-hatch, crack the tide safe and ring the bell to bring the Kestrel in.
+A short point-and-click mystery in a harbour office at night, entered in make.fun's
+[Make the best point and click game](https://make.fun/bounty/best-point-and-click-game-20261206-2000) bounty.
+Mira Quill, the night clerk, has been waiting for a ship that never rang the bell. Light the lamp, read the
+harbour ledger, open the floor hatch, crack the tide safe and ring the bell to bring the Kestrel in.
 
 Everything is drawn at run time on one canvas: no images, no library, no network request. The game is
 played with the mouse, or with keys 1–4 to take an item and Esc to put it down.
