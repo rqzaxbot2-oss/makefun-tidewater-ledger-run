@@ -1,3 +1,7 @@
+// Tidewater Ledger: the hand-in for best-point-and-click-game-20261206-2000. The game itself is
+// game/ — a two-room point-and-click mystery painted on one canvas, with no library, no build step
+// and no network request — and this program copies it and its screenshots to /output with a dossier.
+//
 // A working best-game-01 entry (Node 22, standard library only): the game is this directory's
 // game/ folder, plain static files a desktop browser loads offline (game/index.html and its ES
 // modules, no library and no network request), and the program hands it in. It copies game/ and
